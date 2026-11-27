@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Alex Johnson",
+    "picture": "https://i.pravatar.cc/300?img=12",
+    "email": "alex.johnson@example.com",
+    "days_since_contact": 18,
+    "status": "overdue",
+    "tags": ["college", "close friend"],
+    "bio": "A university friend who loves photography, traveling, and exploring new places.",
+    "goal": 14,
+    "next_due_date": "2026-11-24"
+  },
+  {
+    "id": 2,
+    "name": "Sarah Williams",
+    "picture": "https://i.pravatar.cc/300?img=47",
+    "email": "sarah.williams@example.com",
+    "days_since_contact": 5,
+    "status": "on-track",
+    "tags": ["school", "best friend"],
+    "bio": "One of my closest friends who enjoys reading books and having long conversations.",
+    "goal": 14,
+    "next_due_date": "2026-12-07"
+  },
+  {
+    "id": 3,
+    "name": "Michael Brown",
+    "picture": "https://i.pravatar.cc/300?img=11",
+    "email": "michael.brown@example.com",
+    "days_since_contact": 12,
+    "status": "almost due",
+    "tags": ["university", "gaming"],
+    "bio": "A gaming buddy and university friend who enjoys coding and playing football.",
+    "goal": 14,
+    "next_due_date": "2026-11-30"
+  },
+  {
+    "id": 4,
+    "name": "Emily Davis",
+    "picture": "https://i.pravatar.cc/300?img=44",
+    "email": "emily.davis@example.com",
+    "days_since_contact": 25,
+    "status": "overdue",
+    "tags": ["work", "travel"],
+    "bio": "A friend from a previous project who loves traveling and discovering new cafes.",
+    "goal": 21,
+    "next_due_date": "2026-11-24"
+  },
+  {
+    "id": 5,
+    "name": "Daniel Wilson",
+    "picture": "https://i.pravatar.cc/300?img=13",
+    "email": "daniel.wilson@example.com",
+    "days_since_contact": 3,
+    "status": "on-track",
+    "tags": ["college", "football"],
+    "bio": "A cheerful friend who enjoys football, technology, and weekend hangouts.",
+    "goal": 14,
+    "next_due_date": "2026-12-09"
+  },
+  {
+    "id": 6,
+    "name": "Olivia Martinez",
+    "picture": "https://i.pravatar.cc/300?img=45",
+    "email": "olivia.martinez@example.com",
+    "days_since_contact": 10,
+    "status": "almost due",
+    "tags": ["close friend", "music"],
+    "bio": "A creative friend who loves music, photography, and spending time with friends.",
+    "goal": 14,
+    "next_due_date": "2026-12-02"
+  },
+  {
+    "id": 7,
+    "name": "James Taylor",
+    "picture": "https://i.pravatar.cc/300?img=14",
+    "email": "james.taylor@example.com",
+    "days_since_contact": 32,
+    "status": "overdue",
+    "tags": ["school", "old friend"],
+    "bio": "An old school friend with whom I share many memorable experiences.",
+    "goal": 30,
+    "next_due_date": "2026-11-26"
+  },
+  {
+    "id": 8,
+    "name": "Sophia Anderson",
+    "picture": "https://i.pravatar.cc/300?img=48",
+    "email": "sophia.anderson@example.com",
+    "days_since_contact": 7,
+    "status": "on-track",
+    "tags": ["university", "books"],
+    "bio": "A thoughtful friend who enjoys books, learning new things, and meaningful conversations.",
+    "goal": 21,
+    "next_due_date": "2026-12-12"
+  }
+]
