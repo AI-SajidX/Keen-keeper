@@ -1,23 +1,19 @@
 import "./globals.css";
+import Navbar from "@/components/Navbar";
 import { Toaster } from "sonner";
 
 export const metadata = {
-  title: "KeenKeeper | Keep Your Friendships Alive",
-  description:
-    "A simple way to track, manage, and maintain meaningful friendships.",
+  title: "KeenKeeper",
+  description: "Keep Your Friendships Alive",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body>
+        <Navbar />
         {children}
-
-        <Toaster
-          position="top-right"
-          richColors
-          closeButton
-        />
+        <Toaster position="top-right" richColors />
       </body>
     </html>
   );

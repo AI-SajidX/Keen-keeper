@@ -1,13 +1,35 @@
 @import "tailwindcss";
-@plugin "daisyui";
+
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  color-scheme: light;
+
+  --color-base-100: #ffffff;
+  --color-base-200: #f5f7f6;
+  --color-base-300: #e5e9e7;
+  --color-base-content: #1f2937;
+
+  --color-primary: #635bff;
+  --color-primary-content: #ffffff;
+
+  --color-secondary: #145c43;
+  --color-secondary-content: #ffffff;
+
+  --color-accent: #e9f4ee;
+  --color-accent-content: #145c43;
+
+  --color-neutral: #1f2937;
+  --color-neutral-content: #ffffff;
+}
 
 :root {
   --background: #ffffff;
-  --foreground: #17251e;
-  --primary: #145c43;
-  --primary-light: #e9f4ee;
-  --muted: #6b7280;
-  --border: #e5e7eb;
+  --foreground: #1f2937;
 }
 
 * {
@@ -19,10 +41,11 @@ html {
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #1f2937;
   margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 button,
@@ -36,6 +59,6 @@ button {
 }
 
 a {
-  color: inherit;
   text-decoration: none;
+  color: inherit;
 }
