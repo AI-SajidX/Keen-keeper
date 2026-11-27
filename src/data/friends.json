@@ -95,4 +95,54 @@
     "goal": 21,
     "next_due_date": "2026-12-12"
   }
+    ,
+  {
+    "id": 9,
+    "name": "Ryan Cooper",
+    "picture": "https://i.pravatar.cc/300?img=15",
+    "email": "ryan.cooper@example.com",
+    "days_since_contact": 16,
+    "status": "overdue",
+    "tags": ["university", "music"],
+    "bio": "A university friend who enjoys music, concerts, and exploring new places.",
+    "goal": 14,
+    "next_due_date": "2026-11-26"
+  },
+  {
+    "id": 10,
+    "name": "Liam Scott",
+    "picture": "https://i.pravatar.cc/300?img=16",
+    "email": "liam.scott@example.com",
+    "days_since_contact": 8,
+    "status": "on-track",
+    "tags": ["college", "sports"],
+    "bio": "A friendly college mate who enjoys sports, technology, and hanging out.",
+    "goal": 14,
+    "next_due_date": "2026-12-04"
+  }
+    ,
+  {
+    "id": 11,
+    "name": "Noah Wilson",
+    "picture": "https://i.pravatar.cc/300?img=18",
+    "email": "noah.wilson@example.com",
+    "days_since_contact": 20,
+    "status": "overdue",
+    "tags": ["school", "travel"],
+    "bio": "A longtime school friend who enjoys traveling, photography, and outdoor adventures.",
+    "goal": 14,
+    "next_due_date": "2026-11-22"
+  },
+  {
+    "id": 12,
+    "name": "Emma Thompson",
+    "picture": "https://i.pravatar.cc/300?img=49",
+    "email": "emma.thompson@example.com",
+    "days_since_contact": 6,
+    "status": "on-track",
+    "tags": ["university", "art"],
+    "bio": "A creative university friend who loves art, design, and meaningful conversations.",
+    "goal": 14,
+    "next_due_date": "2026-12-06"
+  }
 ]

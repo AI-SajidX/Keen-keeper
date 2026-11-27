@@ -1,16 +1,19 @@
 import Banner from "@/components/Banner";
 import SummaryCards from "@/components/SummaryCards";
+import FriendGrid from "@/components/FriendGrid";
+import friendsData from "@/data/friends.json";
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-[#F6F8FA]">
-      {/* Home Banner */}
+      {/* Hero Banner */}
       <Banner />
 
       {/* Summary Cards */}
-      <SummaryCards friends={[]} />
+      <SummaryCards friends={friendsData} />
 
-      {/* Friends Section will be added next */}
+      {/* Friends Grid */}
+      <FriendGrid friends={friendsData} />
     </main>
   );
 }
