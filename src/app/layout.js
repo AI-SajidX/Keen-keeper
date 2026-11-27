@@ -1,5 +1,6 @@
 import "./globals.css";
 import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 import { Toaster } from "sonner";
 
 export const metadata = {
@@ -10,9 +11,15 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>
+      <body className="min-h-screen flex flex-col">
         <Navbar />
-        {children}
+
+        <div className="flex-1">
+          {children}
+        </div>
+
+        <Footer />
+
         <Toaster position="top-right" richColors />
       </body>
     </html>
