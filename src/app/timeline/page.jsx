@@ -49,38 +49,6 @@ export default function TimelinePage() {
           </p>
         </div>
 
-        {/* Summary */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
-          <div className="card bg-white border border-gray-100 shadow-sm rounded-xl">
-            <div className="card-body p-5">
-              <p className="text-sm text-gray-500">Total Check-ins</p>
-              <h2 className="text-3xl font-bold text-[#214F40]">
-                {entries.length}
-              </h2>
-            </div>
-          </div>
-
-          <div className="card bg-white border border-gray-100 shadow-sm rounded-xl">
-            <div className="card-body p-5">
-              <p className="text-sm text-gray-500">Calls</p>
-              <h2 className="text-3xl font-bold text-blue-600">
-                {entries.filter((entry) => entry.type === "Call").length}
-              </h2>
-            </div>
-          </div>
-
-          <div className="card bg-white border border-gray-100 shadow-sm rounded-xl">
-            <div className="card-body p-5">
-              <p className="text-sm text-gray-500">Messages & Videos</p>
-              <h2 className="text-3xl font-bold text-purple-600">
-                {entries.filter(
-                  (entry) => entry.type === "Text" || entry.type === "Video"
-                ).length}
-              </h2>
-            </div>
-          </div>
-        </div>
-
         {/* Filters */}
         <div className="card bg-white border border-gray-100 shadow-sm rounded-xl mb-6">
           <div className="card-body p-4">
@@ -108,7 +76,7 @@ export default function TimelinePage() {
           </div>
         </div>
 
-        {/* Timeline */}
+        {/* Activity History */}
         <div className="card bg-white border border-gray-100 shadow-sm rounded-xl">
           <div className="card-body p-5 sm:p-6">
             <div className="flex items-center justify-between mb-6">
